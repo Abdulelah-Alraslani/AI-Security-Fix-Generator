@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/static/style.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Security Fix Generator</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="logo">
+            
+        </div>
+
+        <h1 class="title">
+    🛡️ AI Security Fix Generator
+</h1>
+
+<p class="subtitle">
+    Professional Website Security Scanner Powered by
+    <strong>OWASP ZAP</strong> and
+    <strong>Google Gemini AI</strong>
+</p>
+        <form action="/scan" method="post" onsubmit="showLoading()">
+
+            <input
+                type="text"
+                name="website_url"
+                placeholder="https://example.com"
+                required
+            >
+
+            <button>
+                <div id="loading" style="
+display:none;
+margin-top:25px;
+text-align:center;
+">
+
+<h2>🔍 Scanning Website...</h2>
+
+<p>Please wait...</p>
+
+<p>This may take 1–2 minutes.</p>
+
+</div>
+
+<script>
+
+function showLoading() {
+
+    document.getElementById("loading").style.display = "block";
+
+}
+
+</script>
+                🔍 Start Security Scan
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+...
+
+<script>
+function showLoading(){
+
+    document.getElementById("loading").style.display="block";
+
+}
+</script>
+
+<div id="loading" style="
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(255,255,255,.9);
+z-index:9999;
+">
+
+<div style="
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+font-family:Arial;
+">
+
+<h1>🔍 Scanning Website...</h1>
+
+<p>Please wait...</p>
+
+<p>This may take 1-2 minutes.</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
+
+</body>
+
+</html>

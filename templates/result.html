@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Scan Results</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1 class="title">🛡️ Scan Completed</h1>
+
+<p class="subtitle">
+
+<strong>Target:</strong><br>
+
+{{ website_url }}
+
+</p>
+
+<h2>Total Vulnerabilities: {{ total }}</h2>
+
+<hr>
+
+{% for name, info in alerts %}
+
+<div class="result-card {{ info.risk|lower }}">
+
+<h2>{{ name }}</h2>
+
+<p><b>Risk:</b> {{ info.risk }}</p>
+
+<p><b>Confidence:</b> {{ info.confidence }}</p>
+
+<p>{{ info.description }}</p>
+
+</div>
+
+{% endfor %}
+
+<br>
+
+<a href="/download-report">
+
+<button class="scan-btn">
+
+📄 Download PDF Report
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
